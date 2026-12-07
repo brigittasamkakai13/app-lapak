@@ -1,0 +1,6 @@
+{
+  "name": "AppLapak",
+  "description": "Marketplace & Storefront aplikasi web interaktif dengan model Try-Before-You-Buy: coba gratis langsung di browser, bayar digital, dan buka akses full version secara instan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
